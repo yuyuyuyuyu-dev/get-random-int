@@ -5,7 +5,7 @@
 	height="384"
 >
 	<title>Get random int</title>
-	<rect x="64" y="64" width="384" height="384" fill="#3B5BDB" />
+	<rect x="64" y="64" width="384" height="384" rx="72" fill="#3B5BDB" />
 	<g
 		fill="none"
 		stroke="#FFFFFF"
