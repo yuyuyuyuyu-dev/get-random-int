@@ -72,8 +72,7 @@ kotlin {
             implementation(libs.aboutlibraries.compose.m3)
             implementation(compose.materialIconsExtended)
 
-            implementation(libs.yuyuyuyuyu.myMaterialTheme)
-            implementation(libs.yuyuyuyuyu.simpleTopAppBar)
+            implementation(libs.yuyuyuyuyu.myComposables)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)

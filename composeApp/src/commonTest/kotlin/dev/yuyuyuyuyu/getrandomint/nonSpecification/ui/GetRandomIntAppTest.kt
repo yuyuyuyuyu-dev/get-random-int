@@ -10,13 +10,14 @@ import androidx.compose.ui.test.assertIsFocused
 import androidx.compose.ui.test.assertIsNotFocused
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.hasText
-import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.v2.runComposeUiTest
 import dev.yuyuyuyuyu.getrandomint.ui.GetRandomIntApp
+import dev.yuyuyuyuyu.mycomposables.SimpleTopAppBarTestTags
 import getrandomint.composeapp.generated.resources.Res
 import getrandomint.composeapp.generated.resources.app_name
 import getrandomint.composeapp.generated.resources.open_source_licenses
@@ -35,7 +36,7 @@ class GetRandomIntAppTest {
             setContent { GetRandomIntApp() }
 
             // Act
-            onNodeWithContentDescription("menu").performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.MENU_BUTTON).performClick()
             awaitResourceLoads()
             onNodeWithText(getString(Res.string.open_source_licenses)).performClick()
 
@@ -49,18 +50,18 @@ class GetRandomIntAppTest {
         runComposeUiTest {
             // Arrange
             setContent { GetRandomIntApp() }
-            onNodeWithContentDescription("menu").performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.MENU_BUTTON).performClick()
             awaitResourceLoads()
             onNodeWithText(getString(Res.string.open_source_licenses)).performClick()
 
             // Act
-            onNodeWithContentDescription("navigate back").performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.NAVIGATE_BACK_BUTTON).performClick()
 
             // Assert
             awaitResourceLoads()
             onNodeWithText(getString(Res.string.app_name)).assertExists()
             onNodeWithText("Min").assertExists()
-            onNodeWithContentDescription("navigate back").assertDoesNotExist()
+            onNodeWithTag(SimpleTopAppBarTestTags.NAVIGATE_BACK_BUTTON).assertDoesNotExist()
         }
 
     @Test
@@ -82,7 +83,7 @@ class GetRandomIntAppTest {
             }
 
             // Act
-            onNodeWithContentDescription("menu").performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.MENU_BUTTON).performClick()
             awaitResourceLoads()
             onNode(hasText("Source code") or hasText("ソースコード")).performClick()
 

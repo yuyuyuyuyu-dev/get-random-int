@@ -21,8 +21,8 @@ import dev.yuyuyuyuyu.getrandomint.ui.getRandomInt.GetRandomInt
 import dev.yuyuyuyuyu.getrandomint.ui.getRandomInt.GetRandomIntRoute
 import dev.yuyuyuyuyu.getrandomint.ui.openSourceLicenseList.OpenSourceLicenseList
 import dev.yuyuyuyuyu.getrandomint.ui.openSourceLicenseList.OpenSourceLicenseListRoute
-import dev.yuyuyuyuyu.mymaterialtheme.MyMaterialTheme
-import dev.yuyuyuyuyu.simpleTopAppBar.SimpleTopAppBar
+import dev.yuyuyuyuyu.mycomposables.LittleDivaTheme
+import dev.yuyuyuyuyu.mycomposables.SimpleTopAppBar
 import getrandomint.composeapp.generated.resources.Res
 import getrandomint.composeapp.generated.resources.app_name
 import getrandomint.composeapp.generated.resources.open_source_licenses
@@ -44,7 +44,7 @@ fun GetRandomIntApp() {
             modules(uiModule, domainModule)
         },
     ) {
-        MyMaterialTheme {
+        LittleDivaTheme {
             Scaffold(
                 modifier =
                     Modifier.pointerInput(focusManager) {
