@@ -1,6 +1,6 @@
 {
-	"name": "Compose Multiplatform PWA",
-	"short_name": "Compose PWA",
+	"name": "Get random int",
+	"short_name": "Get random int",
 	"theme_color": "#FFFBFE",
 	"background_color": "#FFFBFE",
 	"display": "standalone",
