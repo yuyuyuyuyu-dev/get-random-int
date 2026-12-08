@@ -63,17 +63,14 @@ kotlin {
             implementation(compose.components.uiToolingPreview)
             implementation(libs.androidx.lifecycle.viewmodelCompose)
             implementation(libs.androidx.lifecycle.runtimeCompose)
-            implementation(libs.androidx.lifecycle.viewmodelNavigation3)
-            implementation(libs.androidx.navigation3.ui)
 
             implementation(project.dependencies.platform(libs.koin.bom))
             implementation(libs.koin.compose)
             implementation(libs.koin.compose.viewmodel)
-            implementation(libs.aboutlibraries.compose.m3)
+            implementation(libs.aboutlibraries.compose.core)
             implementation(compose.materialIconsExtended)
 
-            implementation(libs.yuyuyuyuyu.myMaterialTheme)
-            implementation(libs.yuyuyuyuyu.simpleTopAppBar)
+            implementation(libs.yuyuyuyuyu.myComposables)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)
