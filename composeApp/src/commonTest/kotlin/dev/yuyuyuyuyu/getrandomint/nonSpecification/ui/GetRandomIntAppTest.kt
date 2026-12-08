@@ -20,7 +20,6 @@ import dev.yuyuyuyuyu.getrandomint.ui.GetRandomIntApp
 import dev.yuyuyuyuyu.mycomposables.SimpleTopAppBarTestTags
 import getrandomint.composeapp.generated.resources.Res
 import getrandomint.composeapp.generated.resources.app_name
-import getrandomint.composeapp.generated.resources.open_source_licenses
 import org.jetbrains.compose.resources.ExperimentalResourceApi
 import org.jetbrains.compose.resources.awaitPendingResourceStateLoads
 import org.jetbrains.compose.resources.getString
@@ -38,10 +37,10 @@ class GetRandomIntAppTest {
             // Act
             onNodeWithTag(SimpleTopAppBarTestTags.MENU_BUTTON).performClick()
             awaitResourceLoads()
-            onNodeWithText(getString(Res.string.open_source_licenses)).performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.OPEN_SOURCE_LICENSES_BUTTON).performClick()
 
             // Assert
-            onNodeWithText(getString(Res.string.open_source_licenses)).assertExists()
+            onNode(hasText("Open source licenses") or hasText("オープンソース ライセンス")).assertExists()
             onNodeWithText("Min").assertDoesNotExist()
         }
 
@@ -52,7 +51,7 @@ class GetRandomIntAppTest {
             setContent { GetRandomIntApp() }
             onNodeWithTag(SimpleTopAppBarTestTags.MENU_BUTTON).performClick()
             awaitResourceLoads()
-            onNodeWithText(getString(Res.string.open_source_licenses)).performClick()
+            onNodeWithTag(SimpleTopAppBarTestTags.OPEN_SOURCE_LICENSES_BUTTON).performClick()
 
             // Act
             onNodeWithTag(SimpleTopAppBarTestTags.NAVIGATE_BACK_BUTTON).performClick()
