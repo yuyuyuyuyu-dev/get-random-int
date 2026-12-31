@@ -15,7 +15,11 @@ plugins {
 
 detekt {
     source.setFrom("src")
-    config.setFrom(rootProject.files("config/detekt/detekt.yml"))
+    config.from(
+        resources.text
+            .fromUri("https://raw.githubusercontent.com/yuyuyuyuyu-dev/repo-config/main/detekt.yml")
+            .asFile(),
+    )
     buildUponDefaultConfig = true
 }
 
